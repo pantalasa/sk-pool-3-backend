@@ -1,0 +1,11 @@
+name: lunar-e2e-after-ci-pipeline-second-cb92b6a82
+on:
+  push:
+    paths: [".github/workflows/lunar-e2e-after-ci-pipeline-second-cb92b6a82.yml"]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: localdev-e2e-test-52986850780-1-github-2-e2e
+    steps:
+      - run: 'true'
